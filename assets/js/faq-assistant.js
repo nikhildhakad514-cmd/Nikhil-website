@@ -11,7 +11,7 @@
   const setOpen = (open, restoreFocus = false) => {
     panel.hidden = !open;
     launcher.setAttribute("aria-expanded", String(open));
-    launcher.setAttribute("aria-label", open ? "Close portfolio FAQ assistant" : "Open portfolio FAQ assistant");
+    launcher.setAttribute("aria-label", open ? "Close portfolio FAQ" : "Open portfolio FAQ");
     if (open) closeButton.focus();
     else if (restoreFocus) launcher.focus();
   };
